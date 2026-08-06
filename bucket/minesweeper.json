@@ -1,19 +1,19 @@
 {
-    "version": "0.4.0",
+    "version": "0.4.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TF0119/minesweeper/releases/download/v0.4.0/minesweeper_0.4.0_windows_amd64.zip",
+            "url": "https://github.com/TF0119/minesweeper/releases/download/v0.4.1/minesweeper_0.4.1_windows_amd64.zip",
             "bin": [
                 "minesweeper.exe"
             ],
-            "hash": "6071f1bb30de4fbd8e56473c530413b4d5ef17bd141fdbe0924d93090a862948"
+            "hash": "358effe3ba7615a032d583887376fbd99f41ec69734cf3098ba841bb3d07c19a"
         },
         "arm64": {
-            "url": "https://github.com/TF0119/minesweeper/releases/download/v0.4.0/minesweeper_0.4.0_windows_arm64.zip",
+            "url": "https://github.com/TF0119/minesweeper/releases/download/v0.4.1/minesweeper_0.4.1_windows_arm64.zip",
             "bin": [
                 "minesweeper.exe"
             ],
-            "hash": "4bced64a40e61c679cd571b92036f767936823e3405a7c92c11809007b7a270d"
+            "hash": "4f47c161d5ed48723c93304db4e9f2689b3e704badfa4e0ef31211abcde7f1f5"
         }
     },
     "homepage": "https://github.com/TF0119/minesweeper",
